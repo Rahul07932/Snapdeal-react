@@ -1,0 +1,87 @@
+.order-success-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-success-container h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.order-id {
+  font-size: 18px;
+  color: #1565c0;
+  margin-bottom: 25px;
+}
+
+.payment-section,
+.address-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.payment-section h3,
+.address-section h3 {
+  margin-bottom: 12px;
+  color: #333;
+  font-size: 18px;
+}
+
+.payment-section ul,
+.address-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.payment-section li,
+.address-section li {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #444;
+}
+
+.payment-section li strong,
+.address-section li strong {
+  display: inline-block;
+  width: 120px;
+  font-weight: 600;
+  color: #000;
+}
+
+.back-home-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #2e7d32;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.back-home-link:hover {
+  background-color: #1b5e20;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .order-success-container {
+    padding: 20px;
+  }
+
+  .payment-section li strong,
+  .address-section li strong {
+    width: 100px;
+  }
+}
